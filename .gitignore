@@ -1,0 +1,13 @@
+# macOS
+.DS_Store
+
+# Neovim session files
+*.swp
+*.swo
+Session.vim
+
+# Plugin version lockfile (machine-specific)
+lazy-lock.json
+
+# Local machine-specific overrides (if you ever add them)
+lua/local.lua
